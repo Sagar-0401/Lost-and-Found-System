@@ -1,0 +1,10 @@
+{
+  "name": "lost-and-found-system",
+  "version": "1.0.0",
+  "description": "Lost and Found Management System",
+  "main": "backend/server.js",
+  "scripts": {
+    "start": "node backend/server.js",
+    "build": "npm install --prefix backend && npm install --prefix frontend && npm run build --prefix frontend"
+  }
+}
